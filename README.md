@@ -101,9 +101,9 @@ than pure mean-variance optimisation.
 
 ## Project Structure
 ```
-portfolio-analytics-dashboard/
+portfolio-analytics/
 │
-├── portfolio_analytics_dashboard.ipynb   # Full analysis notebook
+├── portfolio-analytics.ipynb             # Full analysis notebook
 ├── README.md                             # This file
 └── requirements.txt                      # Python dependencies
 ```
