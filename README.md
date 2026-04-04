@@ -114,7 +114,7 @@ portfolio-analytics/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/portfolio-analytics.git
+git clone https://github.com/rabhyasighat/portfolio-analytics.git
 cd portfolio-analytics
 ```
 
@@ -185,18 +185,6 @@ Demonstrated using COVID crash (Feb–Apr 2020) as a case study.
 - CVaR optimisation as alternative to mean-variance
 - Rebalancing simulation with transaction costs
 - Risk parity portfolio construction
-
----
-
-## Background
-
-Built as part of a portfolio targeting asset management and portfolio
-risk roles in London. Methodology follows industry practice as
-described in:
-
-- Black, F. & Litterman, R. — *Global Portfolio Optimization* (1992)
-- Fama, E. & French, K. — *The Cross-Section of Expected Stock Returns* (1992)
-- Markowitz, H. — *Portfolio Selection* (1952)
 
 ---
 
